@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<style>
+  :root { color-scheme: dark; }
+  body {
+    margin: 0;
+    font: 13px/1.55 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", sans-serif;
+    color: #eef3ff;
+    background: #070b14;
+  }
+  .wrap { padding: 26px 28px 18px; }
+  .badge {
+    display: inline-flex; align-items: center; gap: 7px;
+    padding: 5px 9px; border-radius: 999px;
+    border: 1px solid rgba(74, 222, 128, .28);
+    background: rgba(74, 222, 128, .09);
+    color: #86efac; font-size: 11px; letter-spacing: .04em;
+  }
+  h1 { font-size: 24px; line-height: 1.15; margin: 14px 0 8px; letter-spacing: -.02em; }
+  p { margin: 0 0 12px; color: #aab6cc; }
+  ol { margin: 14px 0 0; padding-left: 20px; color: #aab6cc; }
+  li { margin: 6px 0; }
+  code {
+    font: 11px/1.4 "SF Mono", ui-monospace, Menlo, monospace;
+    background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.08);
+    border-radius: 5px; padding: 1px 5px;
+  }
+  .note {
+    margin-top: 16px; padding: 11px 13px; border-radius: 9px;
+    border: 1px solid rgba(251, 191, 36, .26);
+    background: rgba(251, 191, 36, .08);
+    color: #fcd34d; font-size: 12px;
+  }
+  a { color: #6fc3ff; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <span class="badge">✓ Installed</span>
+    <h1>You're ready to connect.</h1>
+    <p>Galaxy Control is now in your Applications folder. Launch it once so macOS registers the
+      widget extension.</p>
+
+    <ol>
+      <li>Enable <strong>Developer options → USB debugging</strong> on the phone.</li>
+      <li>Connect over USB and accept the debugging prompt, or pair over Wi-Fi in the app.</li>
+      <li>Open <strong>Settings → Tools</strong> if the app cannot find <code>adb</code> or <code>scrcpy</code>.</li>
+      <li>Add widgets from <strong>Edit Widgets</strong> and search for <strong>Galaxy Control</strong>.</li>
+    </ol>
+
+    <div class="note">This build is ad-hoc signed and not notarized. On first launch, macOS may ask
+      you to confirm. Use <strong>System Settings → Privacy &amp; Security → Open Anyway</strong> if
+      needed.</div>
+
+    <p style="margin-top:16px;font-size:11px;color:#7d8aa1">Documentation and source:
+      <a href="https://github.com/apiwishboon-spec/galaxy-control">github.com/apiwishboon-spec/galaxy-control</a></p>
+  </div>
+</body>
+</html>

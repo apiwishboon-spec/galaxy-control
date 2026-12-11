@@ -1,0 +1,9 @@
+Galaxy Control
+Copyright © 2026 Apiwish Anutaravanchickul
+
+This product is licensed under the Apache License, Version 2.0.
+See the LICENSE file for the full text.
+
+Galaxy Control talks to Android devices through adb and can launch scrcpy.
+adb and scrcpy are separate projects and are not bundled with this app;
+they remain under their own licenses and copyrights.

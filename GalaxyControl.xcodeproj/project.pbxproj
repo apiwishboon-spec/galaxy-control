@@ -1,0 +1,616 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		02930537FC5C3E66EFE2C6C3 /* Components.swift in Sources */ = {isa = PBXBuildFile; fileRef = 01D08AD879FE7837B8F187C3 /* Components.swift */; };
+		0D8E2F186771CEF1A06D8AC0 /* StorageBrowser.swift in Sources */ = {isa = PBXBuildFile; fileRef = 075451ABFF5BA065903239FC /* StorageBrowser.swift */; };
+		0E19379324E6D8E62AE98336 /* ScrcpyController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9780504910C1D81369C33C8B /* ScrcpyController.swift */; };
+		0F064858EE3DD6FDB0966FD9 /* SystemNotifier.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5ED9C9AA8C54A28CBCDB4A99 /* SystemNotifier.swift */; };
+		119501621D180E9FCEDB3638 /* NotificationsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B3E20D44F70D3FFED0493B72 /* NotificationsView.swift */; };
+		1D90BB065E0F0368C982FD07 /* GalaxyControlApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 506E5CFE3316EBC767D4EE94 /* GalaxyControlApp.swift */; };
+		2885ECEA794ECC68A7E4BA0A /* GalaxyControlWidgets.swift in Sources */ = {isa = PBXBuildFile; fileRef = F9AAF3ECF3ACAEEF95A0E33F /* GalaxyControlWidgets.swift */; };
+		2F1947E495461B02A704FEB3 /* NOTICE in Resources */ = {isa = PBXBuildFile; fileRef = C72CE9053CA1428A98ED0A19 /* NOTICE */; };
+		31C9A5618D9251294A635E87 /* QuickAction.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9A2D338547BADA679D44BE37 /* QuickAction.swift */; };
+		36D36DC5EE640824B8225A8C /* PairingSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = DAFCA4D9A210DF7A579AA280 /* PairingSheet.swift */; };
+		380530C13D587418C509D729 /* PerformanceView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B5DA821EC0D1BCD892442F18 /* PerformanceView.swift */; };
+		3EBEBACDDE6FBDE7217FFCBD /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3C31C249D62B9E9B459B78D1 /* ContentView.swift */; };
+		40B958C7FBB46130810F3FD5 /* GalaxyControlWidgets.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 5B4D3D647CB3DDA8708650F9 /* GalaxyControlWidgets.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		4756353E3B26AAC138AD8D4E /* ScreenRecordingController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9E9C5C206D3FE2DCE34C6921 /* ScreenRecordingController.swift */; };
+		4ADD8E0348D22D637198F9C4 /* AppModel+Actions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 14C54A750D77C7B94347DD92 /* AppModel+Actions.swift */; };
+		530111CA759EEE0E7075CFBD /* Support.swift in Sources */ = {isa = PBXBuildFile; fileRef = 464508A55D7904ED97BBDD61 /* Support.swift */; };
+		5721E91F6C282919D0540443 /* DeviceView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F942F2805A69CF3A7DBEBF0 /* DeviceView.swift */; };
+		7B94AD9491E385C84894AB00 /* ActivityView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8AB52AB8BFC4D96D6D549D5F /* ActivityView.swift */; };
+		7D583A684992C7909B78D182 /* GalaxyControlCore in Frameworks */ = {isa = PBXBuildFile; productRef = 48A6CAD8DCB8B72A0A6807D5 /* GalaxyControlCore */; };
+		AD6E22C2E3ABEE83DB44482B /* AppSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F70E1F2F8C57070885A2E5A /* AppSettings.swift */; };
+		B54EFBBD58AAE94A4AD24046 /* GalaxyControlCore in Frameworks */ = {isa = PBXBuildFile; productRef = A2AF39C2037BB81B930A3F5B /* GalaxyControlCore */; };
+		B75F17A34E4828DBFD2A0367 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 40620384FD63B55E93A76BE8 /* Assets.xcassets */; };
+		BC7D05A4541C10E3132ED95A /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 939ACAAF862F4FCE175C9097 /* SettingsView.swift */; };
+		BDDB1D8D44C4749FF68F14AB /* BatteryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E1DABF12A2D9463C8C178367 /* BatteryView.swift */; };
+		CCA3478026E8145226E4DECC /* AppModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9E584E6A8C1B456A7DFFEB3D /* AppModel.swift */; };
+		E94738BC619655B128F0D06A /* LICENSE in Resources */ = {isa = PBXBuildFile; fileRef = 228A75D0ECF44612CD0EC0C7 /* LICENSE */; };
+		F33545F2B102EEFF87BC11F1 /* FileTransferView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1BD681C45D07E26FEC87D208 /* FileTransferView.swift */; };
+		F77C89235D5983424BE72E02 /* TransferManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 76453D215058DD4CF2A8CB5B /* TransferManager.swift */; };
+		F869EC17E19C92A34906131A /* StorageView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9ED66EF2358E1F9C8D154AFC /* StorageView.swift */; };
+		F97149B8C19082E5D499C1EE /* OverviewView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F22149BB95534EF9EBEBC6B9 /* OverviewView.swift */; };
+		FB0A3DF7D9B8987AE862313A /* ScreenControlView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 77B3D75B1CF037C65BC3DFEA /* ScreenControlView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		2CDFF441A0D1C80255CD4716 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = E1743244CC0C2B9D41159CF2 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 85BAE2E3436E818B1D745AC6;
+			remoteInfo = GalaxyControlWidgets;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		7ADD1CF3BC5102181E658E0C /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				40B958C7FBB46130810F3FD5 /* GalaxyControlWidgets.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		01D08AD879FE7837B8F187C3 /* Components.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Components.swift; sourceTree = "<group>"; };
+		075451ABFF5BA065903239FC /* StorageBrowser.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StorageBrowser.swift; sourceTree = "<group>"; };
+		14C54A750D77C7B94347DD92 /* AppModel+Actions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AppModel+Actions.swift"; sourceTree = "<group>"; };
+		1BD681C45D07E26FEC87D208 /* FileTransferView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FileTransferView.swift; sourceTree = "<group>"; };
+		228A75D0ECF44612CD0EC0C7 /* LICENSE */ = {isa = PBXFileReference; path = LICENSE; sourceTree = "<group>"; };
+		3C31C249D62B9E9B459B78D1 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		40620384FD63B55E93A76BE8 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		464508A55D7904ED97BBDD61 /* Support.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Support.swift; sourceTree = "<group>"; };
+		506E5CFE3316EBC767D4EE94 /* GalaxyControlApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GalaxyControlApp.swift; sourceTree = "<group>"; };
+		5B4D3D647CB3DDA8708650F9 /* GalaxyControlWidgets.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = GalaxyControlWidgets.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		5D8B737ED408E454C7955D6A /* GalaxyControl.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = GalaxyControl.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		5ED9C9AA8C54A28CBCDB4A99 /* SystemNotifier.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SystemNotifier.swift; sourceTree = "<group>"; };
+		5F70E1F2F8C57070885A2E5A /* AppSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppSettings.swift; sourceTree = "<group>"; };
+		76453D215058DD4CF2A8CB5B /* TransferManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TransferManager.swift; sourceTree = "<group>"; };
+		77B3D75B1CF037C65BC3DFEA /* ScreenControlView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScreenControlView.swift; sourceTree = "<group>"; };
+		8AB52AB8BFC4D96D6D549D5F /* ActivityView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ActivityView.swift; sourceTree = "<group>"; };
+		8F942F2805A69CF3A7DBEBF0 /* DeviceView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeviceView.swift; sourceTree = "<group>"; };
+		939ACAAF862F4FCE175C9097 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		9780504910C1D81369C33C8B /* ScrcpyController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScrcpyController.swift; sourceTree = "<group>"; };
+		9A2D338547BADA679D44BE37 /* QuickAction.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuickAction.swift; sourceTree = "<group>"; };
+		9E584E6A8C1B456A7DFFEB3D /* AppModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppModel.swift; sourceTree = "<group>"; };
+		9E9C5C206D3FE2DCE34C6921 /* ScreenRecordingController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScreenRecordingController.swift; sourceTree = "<group>"; };
+		9ED66EF2358E1F9C8D154AFC /* StorageView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StorageView.swift; sourceTree = "<group>"; };
+		B3E20D44F70D3FFED0493B72 /* NotificationsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationsView.swift; sourceTree = "<group>"; };
+		B5DA821EC0D1BCD892442F18 /* PerformanceView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PerformanceView.swift; sourceTree = "<group>"; };
+		BE527064AEB09562851EE835 /* GalaxyControlCore */ = {isa = PBXFileReference; lastKnownFileType = folder; name = GalaxyControlCore; path = Packages/GalaxyControlCore; sourceTree = SOURCE_ROOT; };
+		C72CE9053CA1428A98ED0A19 /* NOTICE */ = {isa = PBXFileReference; path = NOTICE; sourceTree = "<group>"; };
+		DAFCA4D9A210DF7A579AA280 /* PairingSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PairingSheet.swift; sourceTree = "<group>"; };
+		E1DABF12A2D9463C8C178367 /* BatteryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BatteryView.swift; sourceTree = "<group>"; };
+		F22149BB95534EF9EBEBC6B9 /* OverviewView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OverviewView.swift; sourceTree = "<group>"; };
+		F9AAF3ECF3ACAEEF95A0E33F /* GalaxyControlWidgets.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GalaxyControlWidgets.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		0C6926ADFFE68431A8B0153D /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7D583A684992C7909B78D182 /* GalaxyControlCore in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		531C5EB75925FD843DC7F471 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B54EFBBD58AAE94A4AD24046 /* GalaxyControlCore in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		2B293B47E0B60FEF46903929 /* GalaxyControlWidgets */ = {
+			isa = PBXGroup;
+			children = (
+				F9AAF3ECF3ACAEEF95A0E33F /* GalaxyControlWidgets.swift */,
+			);
+			path = GalaxyControlWidgets;
+			sourceTree = "<group>";
+		};
+		2DFBD20C8E75C5457B1B5AC0 /* Packages */ = {
+			isa = PBXGroup;
+			children = (
+				BE527064AEB09562851EE835 /* GalaxyControlCore */,
+			);
+			path = Packages;
+			sourceTree = "<group>";
+		};
+		31D93B80B862DFFF09CCC36A = {
+			isa = PBXGroup;
+			children = (
+				FCF05E36A0D446D18CF55E65 /* GalaxyControl */,
+				2B293B47E0B60FEF46903929 /* GalaxyControlWidgets */,
+				2DFBD20C8E75C5457B1B5AC0 /* Packages */,
+				228A75D0ECF44612CD0EC0C7 /* LICENSE */,
+				C72CE9053CA1428A98ED0A19 /* NOTICE */,
+				5A7C90C7DD3C1B3D1A4B8FDA /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		3B5339674F9298A2A2A40E53 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				8AB52AB8BFC4D96D6D549D5F /* ActivityView.swift */,
+				E1DABF12A2D9463C8C178367 /* BatteryView.swift */,
+				01D08AD879FE7837B8F187C3 /* Components.swift */,
+				8F942F2805A69CF3A7DBEBF0 /* DeviceView.swift */,
+				1BD681C45D07E26FEC87D208 /* FileTransferView.swift */,
+				B3E20D44F70D3FFED0493B72 /* NotificationsView.swift */,
+				F22149BB95534EF9EBEBC6B9 /* OverviewView.swift */,
+				DAFCA4D9A210DF7A579AA280 /* PairingSheet.swift */,
+				B5DA821EC0D1BCD892442F18 /* PerformanceView.swift */,
+				77B3D75B1CF037C65BC3DFEA /* ScreenControlView.swift */,
+				939ACAAF862F4FCE175C9097 /* SettingsView.swift */,
+				9ED66EF2358E1F9C8D154AFC /* StorageView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		5A7C90C7DD3C1B3D1A4B8FDA /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				5D8B737ED408E454C7955D6A /* GalaxyControl.app */,
+				5B4D3D647CB3DDA8708650F9 /* GalaxyControlWidgets.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		C30A4F3899640C094CA7C764 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				9A2D338547BADA679D44BE37 /* QuickAction.swift */,
+				9780504910C1D81369C33C8B /* ScrcpyController.swift */,
+				9E9C5C206D3FE2DCE34C6921 /* ScreenRecordingController.swift */,
+				075451ABFF5BA065903239FC /* StorageBrowser.swift */,
+				464508A55D7904ED97BBDD61 /* Support.swift */,
+				5ED9C9AA8C54A28CBCDB4A99 /* SystemNotifier.swift */,
+				76453D215058DD4CF2A8CB5B /* TransferManager.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		FCF05E36A0D446D18CF55E65 /* GalaxyControl */ = {
+			isa = PBXGroup;
+			children = (
+				C30A4F3899640C094CA7C764 /* Services */,
+				3B5339674F9298A2A2A40E53 /* Views */,
+				9E584E6A8C1B456A7DFFEB3D /* AppModel.swift */,
+				14C54A750D77C7B94347DD92 /* AppModel+Actions.swift */,
+				5F70E1F2F8C57070885A2E5A /* AppSettings.swift */,
+				40620384FD63B55E93A76BE8 /* Assets.xcassets */,
+				3C31C249D62B9E9B459B78D1 /* ContentView.swift */,
+				506E5CFE3316EBC767D4EE94 /* GalaxyControlApp.swift */,
+			);
+			path = GalaxyControl;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		85BAE2E3436E818B1D745AC6 /* GalaxyControlWidgets */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 0A2A1FC19B3669544C363B4C /* Build configuration list for PBXNativeTarget "GalaxyControlWidgets" */;
+			buildPhases = (
+				6F11526AEC18A2713307CC92 /* Sources */,
+				531C5EB75925FD843DC7F471 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = GalaxyControlWidgets;
+			packageProductDependencies = (
+				A2AF39C2037BB81B930A3F5B /* GalaxyControlCore */,
+			);
+			productName = GalaxyControlWidgets;
+			productReference = 5B4D3D647CB3DDA8708650F9 /* GalaxyControlWidgets.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		B619FBF9C11AB88E076DFE30 /* GalaxyControl */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = FFBAF9CB748DB1E19B15DDC3 /* Build configuration list for PBXNativeTarget "GalaxyControl" */;
+			buildPhases = (
+				68AF31A75F3914B61AD956E8 /* Sources */,
+				A892FDD73F4F662A63232D16 /* Resources */,
+				0C6926ADFFE68431A8B0153D /* Frameworks */,
+				7ADD1CF3BC5102181E658E0C /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				FFE0ECE47B9E3E7832AE2107 /* PBXTargetDependency */,
+			);
+			name = GalaxyControl;
+			packageProductDependencies = (
+				48A6CAD8DCB8B72A0A6807D5 /* GalaxyControlCore */,
+			);
+			productName = GalaxyControl;
+			productReference = 5D8B737ED408E454C7955D6A /* GalaxyControl.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		E1743244CC0C2B9D41159CF2 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					85BAE2E3436E818B1D745AC6 = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Manual;
+					};
+					B619FBF9C11AB88E076DFE30 = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Manual;
+					};
+				};
+			};
+			buildConfigurationList = 47332B26362304B492C2458D /* Build configuration list for PBXProject "GalaxyControl" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 31D93B80B862DFFF09CCC36A;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				164861D285AD5B52F4F6A05D /* XCLocalSwiftPackageReference "Packages/GalaxyControlCore" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 5A7C90C7DD3C1B3D1A4B8FDA /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				B619FBF9C11AB88E076DFE30 /* GalaxyControl */,
+				85BAE2E3436E818B1D745AC6 /* GalaxyControlWidgets */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A892FDD73F4F662A63232D16 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B75F17A34E4828DBFD2A0367 /* Assets.xcassets in Resources */,
+				E94738BC619655B128F0D06A /* LICENSE in Resources */,
+				2F1947E495461B02A704FEB3 /* NOTICE in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		68AF31A75F3914B61AD956E8 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7B94AD9491E385C84894AB00 /* ActivityView.swift in Sources */,
+				4ADD8E0348D22D637198F9C4 /* AppModel+Actions.swift in Sources */,
+				CCA3478026E8145226E4DECC /* AppModel.swift in Sources */,
+				AD6E22C2E3ABEE83DB44482B /* AppSettings.swift in Sources */,
+				BDDB1D8D44C4749FF68F14AB /* BatteryView.swift in Sources */,
+				02930537FC5C3E66EFE2C6C3 /* Components.swift in Sources */,
+				3EBEBACDDE6FBDE7217FFCBD /* ContentView.swift in Sources */,
+				5721E91F6C282919D0540443 /* DeviceView.swift in Sources */,
+				F33545F2B102EEFF87BC11F1 /* FileTransferView.swift in Sources */,
+				1D90BB065E0F0368C982FD07 /* GalaxyControlApp.swift in Sources */,
+				119501621D180E9FCEDB3638 /* NotificationsView.swift in Sources */,
+				F97149B8C19082E5D499C1EE /* OverviewView.swift in Sources */,
+				36D36DC5EE640824B8225A8C /* PairingSheet.swift in Sources */,
+				380530C13D587418C509D729 /* PerformanceView.swift in Sources */,
+				31C9A5618D9251294A635E87 /* QuickAction.swift in Sources */,
+				0E19379324E6D8E62AE98336 /* ScrcpyController.swift in Sources */,
+				FB0A3DF7D9B8987AE862313A /* ScreenControlView.swift in Sources */,
+				4756353E3B26AAC138AD8D4E /* ScreenRecordingController.swift in Sources */,
+				BC7D05A4541C10E3132ED95A /* SettingsView.swift in Sources */,
+				0D8E2F186771CEF1A06D8AC0 /* StorageBrowser.swift in Sources */,
+				F869EC17E19C92A34906131A /* StorageView.swift in Sources */,
+				530111CA759EEE0E7075CFBD /* Support.swift in Sources */,
+				0F064858EE3DD6FDB0966FD9 /* SystemNotifier.swift in Sources */,
+				F77C89235D5983424BE72E02 /* TransferManager.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6F11526AEC18A2713307CC92 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2885ECEA794ECC68A7E4BA0A /* GalaxyControlWidgets.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		FFE0ECE47B9E3E7832AE2107 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 85BAE2E3436E818B1D745AC6 /* GalaxyControlWidgets */;
+			targetProxy = 2CDFF441A0D1C80255CD4716 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		18A02CA1C36116DD3627AFA7 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Config/GalaxyControl-Info.plist";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.galaxycontrol.app;
+				PRODUCT_NAME = "Galaxy Control";
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		1D256C0E9D220DFE72DB7298 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_APP_SANDBOX = NO;
+				ENABLE_HARDENED_RUNTIME = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_STRICT_CONCURRENCY = minimal;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		41D843CC3007E3941E88FDD3 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = Config/GalaxyControlWidgets.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Config/GalaxyControlWidgets-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../../../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.galaxycontrol.app.widgets;
+				PRODUCT_NAME = GalaxyControlWidgets;
+				SDKROOT = macosx;
+				SKIP_INSTALL = YES;
+			};
+			name = Debug;
+		};
+		758398C6DA43BCDE076E8D9F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = Config/GalaxyControlWidgets.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Config/GalaxyControlWidgets-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../../../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.galaxycontrol.app.widgets;
+				PRODUCT_NAME = GalaxyControlWidgets;
+				SDKROOT = macosx;
+				SKIP_INSTALL = YES;
+			};
+			name = Release;
+		};
+		A3BA6FC73CD278B549839110 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_APP_SANDBOX = NO;
+				ENABLE_HARDENED_RUNTIME = NO;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_STRICT_CONCURRENCY = minimal;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		C9A2E51DF97DE64F46D67F72 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Config/GalaxyControl-Info.plist";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.galaxycontrol.app;
+				PRODUCT_NAME = "Galaxy Control";
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		0A2A1FC19B3669544C363B4C /* Build configuration list for PBXNativeTarget "GalaxyControlWidgets" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				41D843CC3007E3941E88FDD3 /* Debug */,
+				758398C6DA43BCDE076E8D9F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		47332B26362304B492C2458D /* Build configuration list for PBXProject "GalaxyControl" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1D256C0E9D220DFE72DB7298 /* Debug */,
+				A3BA6FC73CD278B549839110 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		FFBAF9CB748DB1E19B15DDC3 /* Build configuration list for PBXNativeTarget "GalaxyControl" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C9A2E51DF97DE64F46D67F72 /* Debug */,
+				18A02CA1C36116DD3627AFA7 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		164861D285AD5B52F4F6A05D /* XCLocalSwiftPackageReference "Packages/GalaxyControlCore" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/GalaxyControlCore;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		48A6CAD8DCB8B72A0A6807D5 /* GalaxyControlCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = GalaxyControlCore;
+		};
+		A2AF39C2037BB81B930A3F5B /* GalaxyControlCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = GalaxyControlCore;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = E1743244CC0C2B9D41159CF2 /* Project object */;
+}

@@ -1,0 +1,422 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Galaxy Control — Android control center for macOS</title>
+  <meta name="description" content="A local-only macOS app for Android devices: live telemetry, wireless ADB pairing, scrcpy screen mirroring, file transfer and widgets. Open source under Apache 2.0.">
+  <meta name="theme-color" content="#060911">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Galaxy Control — Android control center for macOS">
+  <meta property="og:description" content="Live telemetry, wireless ADB, scrcpy mirroring and widgets. Local-only, open source, no telemetry.">
+  <meta property="og:image" content="https://galaxy-control.pages.dev/assets/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:url" content="https://galaxy-control.pages.dev/">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/favicon-32.png" sizes="32x32">
+  <link rel="icon" href="assets/favicon-192.png" sizes="192x192">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+  <link rel="stylesheet" href="styles.css">
+  <noscript>
+    <style>
+      .reveal { opacity: 1; transform: none; }
+      .nav-links { display: flex !important; position: static; flex-direction: row; padding: 0; background: none; border: 0; }
+      .nav-toggle { display: none; }
+    </style>
+  </noscript>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <div class="noise" aria-hidden="true"></div>
+  <div class="aurora" aria-hidden="true">
+    <span class="blob blob-a"></span>
+    <span class="blob blob-b"></span>
+    <span class="blob blob-c"></span>
+  </div>
+
+  <header class="nav" id="top">
+    <div class="shell nav-inner">
+      <a class="brand" href="#top" aria-label="Galaxy Control home">
+        <img src="assets/favicon-192.png" alt="" width="30" height="30">
+        <span>Galaxy Control</span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links">
+        <span></span><span></span>
+        <span class="sr-only">Menu</span>
+      </button>
+
+      <nav class="nav-links" id="nav-links">
+        <a href="#features">Features</a>
+        <a href="#install">Install</a>
+        <a href="#faq">FAQ</a>
+        <a href="https://github.com/apiwishboon-spec/galaxy-control" target="_blank" rel="noopener">GitHub</a>
+        <a class="button button-small" href="https://github.com/apiwishboon-spec/galaxy-control/releases/latest/download/GalaxyControl-1.0.pkg" data-pkg-link>
+          Download
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero shell">
+      <div class="hero-copy reveal">
+        <span class="badge"><i></i> v<span data-release-version>1.0</span> · Apache 2.0 · Open source</span>
+        <h1>Your Android.<br><span class="gradient-text">On your Mac.</span></h1>
+        <p class="lede">
+          A calm, native control center for Android devices. Watch battery, CPU, memory and storage.
+          Pair over Wi-Fi. Mirror the screen with scrcpy. Move files. Add widgets.
+        </p>
+        <div class="cta-row">
+          <a class="button button-primary" href="https://github.com/apiwishboon-spec/galaxy-control/releases/latest/download/GalaxyControl-1.0.pkg" data-pkg-link>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0 4-4m-4 4-4-4M5 21h14"/></svg>
+            Download for macOS
+          </a>
+          <a class="button button-ghost" href="https://github.com/apiwishboon-spec/galaxy-control" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" aria-hidden="true" class="fill"><path d="M12 .8a11.2 11.2 0 0 0-3.5 21.8c.6.1.8-.2.8-.5v-2c-3.1.7-3.8-1.3-3.8-1.3-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.1.1 1.7 1.2 1.7 1.2 1 1.7 2.6 1.2 3.2.9.1-.7.4-1.2.7-1.5-2.5-.3-5.1-1.2-5.1-5.5 0-1.2.4-2.2 1.1-3-.1-.3-.5-1.4.1-3 0 0 .9-.3 3.1 1.2a10.7 10.7 0 0 1 5.6 0C18.9 5.6 19.8 6 19.8 6c.6 1.6.2 2.7.1 3 .7.8 1.1 1.8 1.1 3 0 4.3-2.6 5.2-5.1 5.5.4.3.8 1 .8 2v3c0 .3.2.6.8.5A11.2 11.2 0 0 0 12 .8Z"/></svg>
+            View source
+          </a>
+        </div>
+        <ul class="hero-meta">
+          <li>macOS 14+</li>
+          <li>USB &amp; Wi-Fi ADB</li>
+          <li>No telemetry</li>
+        </ul>
+      </div>
+
+      <div class="hero-visual reveal" data-delay="120">
+        <div class="glow-ring" aria-hidden="true"></div>
+        <div class="app-window" role="img" aria-label="Preview of the Galaxy Control overview screen">
+          <div class="titlebar">
+            <span class="dots"><i></i><i></i><i></i></span>
+            <span class="titlebar-title">Galaxy Control</span>
+            <span class="conn"><i></i> Connected</span>
+          </div>
+          <div class="app-body">
+            <aside class="mock-sidebar" aria-hidden="true">
+              <div class="mock-brand"><img src="assets/favicon-192.png" alt="" width="20" height="20"><span>Galaxy</span></div>
+              <span class="mock-nav active"><b class="sq"></b>Overview</span>
+              <span class="mock-nav"><b class="sq"></b>Device</span>
+              <span class="mock-nav"><b class="sq"></b>Battery</span>
+              <span class="mock-nav"><b class="sq"></b>Performance</span>
+              <span class="mock-nav"><b class="sq"></b>Storage</span>
+              <span class="mock-nav"><b class="sq"></b>Files</span>
+              <span class="mock-nav"><b class="sq"></b>Screen</span>
+              <span class="mock-nav"><b class="sq"></b>Activity</span>
+              <span class="mock-nav"><b class="sq"></b>Settings</span>
+              <div class="mock-sidefoot"><i></i> ADB ready</div>
+            </aside>
+            <div class="mock-main">
+              <div class="mock-head">
+                <div>
+                  <h3>Overview</h3>
+                  <p>A calm view of your phone.</p>
+                </div>
+                <span class="mock-sync">Updated now</span>
+              </div>
+
+              <div class="mock-hero">
+                <div class="mock-device">
+                  <span class="pill"><i></i> Wi-Fi</span>
+                  <h4>Galaxy A36 5G</h4>
+                  <p>SM-A366B · Android 17</p>
+                </div>
+                <div class="battery-ring">
+                  <svg viewBox="0 0 84 84" aria-hidden="true">
+                    <circle cx="42" cy="42" r="35" class="track"/>
+                    <circle cx="42" cy="42" r="35" class="fill" style="--pct: 30"/>
+                  </svg>
+                  <div><strong>30%</strong><span>battery</span></div>
+                </div>
+              </div>
+
+              <div class="mock-actions" aria-hidden="true">
+                <span><i class="ico mirror"></i>Mirror</span>
+                <span><i class="ico shot"></i>Screenshot</span>
+                <span><i class="ico files"></i>Files</span>
+              </div>
+
+              <div class="mock-stats" aria-hidden="true">
+                <div><span>CPU</span><strong>15%</strong><em><i style="width:15%"></i></em></div>
+                <div><span>Memory</span><strong>4.9 <small>/ 7.7 GB</small></strong><em><i style="width:63%"></i></em></div>
+                <div><span>Storage</span><strong>95.7 <small>/ 110 GB</small></strong><em><i style="width:87%"></i></em></div>
+              </div>
+
+              <div class="mock-chart" aria-hidden="true">
+                <div class="chart-head"><span>Battery · last hour</span><span class="chart-live">live</span></div>
+                <div class="bars">
+                  <i style="--h:42%"></i><i style="--h:48%"></i><i style="--h:44%"></i><i style="--h:55%"></i>
+                  <i style="--h:52%"></i><i style="--h:61%"></i><i style="--h:58%"></i><i style="--h:67%"></i>
+                  <i style="--h:63%"></i><i style="--h:72%"></i><i style="--h:69%"></i><i style="--h:78%"></i>
+                  <i style="--h:74%"></i><i style="--h:82%"></i>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="float-card fc-one"><span class="dot green"></span> Snapshot written <b>now</b></div>
+        <div class="float-card fc-two"><span class="dot blue"></span> scrcpy <b>5.0.1</b></div>
+      </div>
+    </section>
+
+    <section class="marquee" aria-label="Built with">
+      <div class="shell marquee-inner">
+        <span>Built for macOS</span>
+        <i></i><span>ADB</span><i></i><span>scrcpy</span><i></i><span>WidgetKit</span><i></i><span>SwiftUI</span>
+      </div>
+    </section>
+
+    <section class="section shell" id="features">
+      <div class="section-head reveal">
+        <span class="kicker">Everything in one place</span>
+        <h2>Less switching. More control.</h2>
+        <p>No cloud dashboard, no account, no browser tab. Just your device, your Mac, and the tools already on it.</p>
+      </div>
+
+      <div class="feature-grid">
+        <article class="feature-card reveal">
+          <span class="feature-icon">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 2h8a2 2 0 0 1 2 2v16a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2Z"/><path d="M11 18h2"/></svg>
+          </span>
+          <h3>USB and wireless ADB</h3>
+          <p>Detect devices over USB or authenticated Wi-Fi. Pair with a six-digit code, remember trusted phones, and reconnect with backoff.</p>
+          <span class="tag">pairing-code flow</span>
+        </article>
+
+        <article class="feature-card reveal" data-delay="60">
+          <span class="feature-icon">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h4l2-6 4 12 2-6h6"/></svg>
+          </span>
+          <h3>Live telemetry</h3>
+          <p>Battery, charging state, CPU load, memory, storage and uptime. History is stored locally in SQLite with configurable polling.</p>
+          <span class="tag">Swift Charts</span>
+        </article>
+
+        <article class="feature-card reveal" data-delay="120">
+          <span class="feature-icon">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+          </span>
+          <h3>Screen control</h3>
+          <p>Launch scrcpy with one click. Resolution, bit rate, stay-awake and screen-off options are built into Settings.</p>
+          <span class="tag">scrcpy window</span>
+        </article>
+
+        <article class="feature-card reveal">
+          <span class="feature-icon">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7a2 2 0 0 1 2-2h5l2 3h7a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z"/></svg>
+          </span>
+          <h3>Files and storage</h3>
+          <p>Browse shared storage, download and upload files, and review transfer history. Protected app data stays out of reach.</p>
+          <span class="tag">/sdcard only</span>
+        </article>
+
+        <article class="feature-card reveal" data-delay="60">
+          <span class="feature-icon">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="8" height="8" rx="2"/><rect x="13" y="3" width="8" height="8" rx="2"/><rect x="3" y="13" width="8" height="8" rx="2"/><rect x="13" y="13" width="8" height="8" rx="2"/></svg>
+          </span>
+          <h3>Widgets that stay quiet</h3>
+          <p>Small, medium and large widgets read a compact cached snapshot. They show last known state, never a fake live feed.</p>
+          <span class="tag">WidgetKit</span>
+        </article>
+
+        <article class="feature-card reveal" data-delay="120">
+          <span class="feature-icon">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4 6v5c0 5 3.4 8.4 8 10 4.6-1.6 8-5 8-10V6Z"/><path d="m9 12 2 2 4-4"/></svg>
+          </span>
+          <h3>Privacy by default</h3>
+          <p>No telemetry, analytics, accounts or cloud sync. Notification inspection is off unless you ask, and pairing codes are never stored.</p>
+          <span class="tag">local only</span>
+        </article>
+      </div>
+    </section>
+
+    <section class="section shell split">
+      <div class="split-copy reveal">
+        <span class="kicker">Built for real troubleshooting</span>
+        <h2>When something breaks, it tells you what to do.</h2>
+        <p>
+          Every connection state has a next step: install the tools, unlock the phone, approve USB
+          debugging, re-pair Wi-Fi, or use the diagnostics log. Errors are specific instead of
+          mysterious.
+        </p>
+        <ul class="check-list">
+          <li><span>✓</span> Detects missing <code>adb</code> and <code>scrcpy</code> with a path picker</li>
+          <li><span>✓</span> Shows unauthorized and offline devices separately</li>
+          <li><span>✓</span> Rotating local log with a Finder reveal button</li>
+          <li><span>✓</span> Copyable diagnostics — no notification or clipboard content</li>
+        </ul>
+      </div>
+      <div class="terminal-card reveal" data-delay="100">
+        <div class="terminal-head">
+          <span class="dots"><i></i><i></i><i></i></span>
+          <span>Terminal</span>
+          <button class="copy" type="button" data-copy="brew install android-platform-tools scrcpy">Copy</button>
+        </div>
+        <pre><span class="prompt">$</span> brew install android-platform-tools scrcpy
+<span class="muted"># then open Galaxy Control</span>
+<span class="ok">✓ adb /opt/homebrew/bin/adb</span>
+<span class="ok">✓ scrcpy /opt/homebrew/bin/scrcpy</span>
+<span class="warn">! waiting for a device…</span></pre>
+        <div class="terminal-foot">The app finds Homebrew, Android SDK and common PATH locations automatically.</div>
+      </div>
+    </section>
+
+    <section class="section shell" id="install">
+      <div class="section-head reveal">
+        <span class="kicker">Install</span>
+        <h2>From download to connected in minutes.</h2>
+        <p>Choose the installer for the normal path. The zip is there if you prefer to manage the app yourself.</p>
+      </div>
+
+      <div class="download-grid">
+        <article class="download-card primary reveal">
+          <div class="download-head">
+            <span class="file-icon">pkg</span>
+            <div>
+              <h3>macOS installer</h3>
+              <p>Recommended · installs to Applications</p>
+            </div>
+          </div>
+          <div class="download-meta">
+            <span>Version <b data-release-version>1.0</b></span>
+            <span>~2.7 MB</span>
+            <span>macOS 14+</span>
+          </div>
+          <a class="button button-primary full" href="https://github.com/apiwishboon-spec/galaxy-control/releases/latest/download/GalaxyControl-1.0.pkg" data-pkg-link>
+            Download .pkg
+          </a>
+          <p class="fine">Includes the Apache 2.0 license agreement and the widget extension.</p>
+        </article>
+
+        <article class="download-card reveal" data-delay="80">
+          <div class="download-head">
+            <span class="file-icon zip">zip</span>
+            <div>
+              <h3>Application archive</h3>
+              <p>For manual installation</p>
+            </div>
+          </div>
+          <div class="download-meta">
+            <span>Version <b data-release-version>1.0</b></span>
+            <span>~2.7 MB</span>
+            <span>Ad-hoc signed</span>
+          </div>
+          <a class="button button-ghost full" href="https://github.com/apiwishboon-spec/galaxy-control/releases/latest/download/GalaxyControl-1.0.zip" data-zip-link>
+            Download .zip
+          </a>
+          <p class="fine">Drag the app to Applications, then launch it once to register widgets.</p>
+        </article>
+      </div>
+
+      <div class="notice reveal">
+        <span class="notice-icon">!</span>
+        <div>
+          <strong>This build is ad-hoc signed, not notarized.</strong>
+          <p>macOS may show an unidentified-developer warning. Open <b>System Settings → Privacy &amp; Security</b>, click <b>Open Anyway</b>, then confirm. A Developer ID signed and notarized build is planned.</p>
+        </div>
+      </div>
+
+      <ol class="steps">
+        <li class="reveal">
+          <span class="step-num">01</span>
+          <h3>Install the tools</h3>
+          <p>Galaxy Control does not bundle ADB or scrcpy. Install them once with Homebrew.</p>
+          <div class="code-line"><code>brew install android-platform-tools scrcpy</code><button class="copy small" type="button" data-copy="brew install android-platform-tools scrcpy">Copy</button></div>
+        </li>
+        <li class="reveal" data-delay="60">
+          <span class="step-num">02</span>
+          <h3>Prepare the phone</h3>
+          <p>Enable Developer options and USB debugging. For Wi-Fi, open Wireless debugging and use the pairing-code flow in the app.</p>
+        </li>
+        <li class="reveal" data-delay="120">
+          <span class="step-num">03</span>
+          <h3>Connect and go</h3>
+          <p>Plug in or pair, accept the debugging prompt, then use Overview, Files, Screen and Widgets. Your history stays on the Mac.</p>
+        </li>
+      </ol>
+    </section>
+
+    <section class="section shell" id="faq">
+      <div class="section-head reveal">
+        <span class="kicker">Questions</span>
+        <h2>Straight answers.</h2>
+      </div>
+      <div class="faq reveal">
+        <details>
+          <summary>Does it work with phones other than Samsung?</summary>
+          <p>Yes. Galaxy Control talks to the standard ADB surface and was built and tested with a Samsung Galaxy A36 5G on Android 17. Other Android devices should work, though OEM-specific output can vary. Capability differences are surfaced as errors instead of being hidden.</p>
+        </details>
+        <details>
+          <summary>Is the screen embedded inside the app window?</summary>
+          <p>No. scrcpy opens its own window. macOS does not allow another app's window to be reliably reparented into a SwiftUI view, so the honest path is one-click scrcpy with the right options. A native in-app stream is a separate, larger project.</p>
+        </details>
+        <details>
+          <summary>Why is there no QR pairing yet?</summary>
+          <p>The pairing-code flow is implemented and works with the standard ADB pairing service. QR pairing is not shipped until its payload handling can be verified properly on a real device. It is not faked.</p>
+        </details>
+        <details>
+          <summary>Where does widget data come from?</summary>
+          <p>The app writes a compact JSON snapshot while it runs. Widgets read that cache and show a timestamp. They are not a real-time channel and will not update by themselves while the app is closed.</p>
+        </details>
+        <details>
+          <summary>What data leaves my Mac?</summary>
+          <p>Nothing is uploaded by the app. No analytics, accounts or cloud backend. ADB and scrcpy talk directly to your device. The app keeps local history, logs and the widget snapshot, all removable from Settings.</p>
+        </details>
+        <details>
+          <summary>How do I uninstall it?</summary>
+          <p>Quit the app, move it from Applications to the Trash, then remove <code>~/Library/Application Support/GalaxyControl</code> and <code>~/Library/Logs/GalaxyControl</code> if you want a clean removal. Trusted devices and settings live in the app's preferences.</p>
+        </details>
+      </div>
+    </section>
+
+    <section class="cta shell reveal">
+      <div class="cta-inner">
+        <img src="assets/app-icon.png" alt="Galaxy Control app icon" width="72" height="72">
+        <div>
+          <h2>Ready when your phone is.</h2>
+          <p>Local-only, open source, and built to be understood.</p>
+        </div>
+        <a class="button button-primary" href="https://github.com/apiwishboon-spec/galaxy-control/releases/latest/download/GalaxyControl-1.0.pkg" data-pkg-link>Download for macOS</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="shell footer-grid">
+      <div>
+        <a class="brand" href="#top">
+          <img src="assets/favicon-192.png" alt="" width="26" height="26">
+          <span>Galaxy Control</span>
+        </a>
+        <p class="footer-note">A local-only Android control center for macOS.<br>Not affiliated with Samsung or Google.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Product</h4>
+        <a href="#features">Features</a>
+        <a href="#install">Install</a>
+        <a href="#faq">FAQ</a>
+      </div>
+      <div class="footer-col">
+        <h4>Project</h4>
+        <a href="https://github.com/apiwishboon-spec/galaxy-control" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://github.com/apiwishboon-spec/galaxy-control/releases" target="_blank" rel="noopener">Releases</a>
+        <a href="https://github.com/apiwishboon-spec/galaxy-control/blob/main/LICENSE" target="_blank" rel="noopener">License</a>
+      </div>
+      <div class="footer-col">
+        <h4>Docs</h4>
+        <a href="https://github.com/apiwishboon-spec/galaxy-control/blob/main/docs/USER_GUIDE.md" target="_blank" rel="noopener">User guide</a>
+        <a href="https://github.com/apiwishboon-spec/galaxy-control/blob/main/docs/PRIVACY.md" target="_blank" rel="noopener">Privacy</a>
+        <a href="https://github.com/apiwishboon-spec/galaxy-control/blob/main/docs/LIMITATIONS.md" target="_blank" rel="noopener">Limitations</a>
+      </div>
+    </div>
+    <div class="shell footer-bottom">
+      <span>Copyright © <span data-year>2026</span> Apiwish Anutaravanchickul.</span>
+      <span>Apache License 2.0 · adb and scrcpy are separate projects.</span>
+    </div>
+  </footer>
+</body>
+</html>

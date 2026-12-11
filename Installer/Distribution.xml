@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<installer-gui-script minSpecVersion="2">
+    <title>Galaxy Control</title>
+    <organization>com.galaxycontrol</organization>
+    <domains enable_localSystem="true" enable_currentUserHome="false" enable_anywhere="false"/>
+    <options customize="never" require-scripts="false" hostArchitectures="arm64,x86_64"/>
+
+    <welcome file="welcome.html" mime-type="text/html"/>
+    <license file="license.txt" mime-type="text/plain"/>
+    <conclusion file="conclusion.html" mime-type="text/html"/>
+
+    <choices-outline>
+        <line choice="default"/>
+    </choices-outline>
+    <choice id="default" title="Galaxy Control" visible="false">
+        <pkg-ref id="com.galaxycontrol.app"/>
+    </choice>
+
+    <pkg-ref id="com.galaxycontrol.app" version="__VERSION__" onConclusion="none">component.pkg</pkg-ref>
+</installer-gui-script>

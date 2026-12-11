@@ -1,0 +1,28 @@
+# macOS
+.DS_Store
+
+# Build output
+.build/
+DerivedData/
+dist/
+
+# Xcode user state
+*.xcuserstate
+xcuserdata/
+*.xcscmblueprint
+
+# Swift Package Manager
+Packages/GalaxyControlCore/.build/
+.swiftpm/
+
+# Local artifacts
+*.xccheckout
+*.moved-aside
+
+# Cloudflare
+.wrangler/
+node_modules/
+
+# Local installers
+*.pkg
+.github/

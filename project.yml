@@ -1,0 +1,116 @@
+name: GalaxyControl
+options:
+  bundleIdPrefix: com.galaxycontrol
+  deploymentTarget:
+    macOS: "14.0"
+  createIntermediateGroups: true
+  groupSortPosition: top
+  developmentLanguage: en
+
+packages:
+  GalaxyControlCore:
+    path: Packages/GalaxyControlCore
+
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    MACOSX_DEPLOYMENT_TARGET: "14.0"
+    CODE_SIGN_STYLE: Manual
+    CODE_SIGN_IDENTITY: "-"
+    DEVELOPMENT_TEAM: ""
+    ENABLE_HARDENED_RUNTIME: NO
+    ENABLE_APP_SANDBOX: NO
+    ENABLE_USER_SCRIPT_SANDBOXING: NO
+    CLANG_ENABLE_MODULES: YES
+    SWIFT_STRICT_CONCURRENCY: minimal
+
+targets:
+  GalaxyControl:
+    type: application
+    platform: macOS
+    sources:
+      - path: GalaxyControl
+        excludes:
+          - "**/.DS_Store"
+      - path: LICENSE
+        buildPhase: resources
+      - path: NOTICE
+        buildPhase: resources
+    dependencies:
+      - package: GalaxyControlCore
+      - target: GalaxyControlWidgets
+        embed: true
+    info:
+      path: Config/GalaxyControl-Info.plist
+      properties:
+        CFBundleDisplayName: Galaxy Control
+        CFBundleName: Galaxy Control
+        CFBundleShortVersionString: "1.0"
+        CFBundleVersion: "1"
+        LSMinimumSystemVersion: "14.0"
+        LSApplicationCategoryType: public.app-category.utilities
+        NSPrincipalClass: NSApplication
+        NSHumanReadableCopyright: "Copyright © 2026 Apiwish Anutaravanchickul. Licensed under the Apache License 2.0."
+        CFBundleIconName: AppIcon
+        NSSupportsAutomaticGraphicsSwitching: true
+        NSHighResolutionCapable: true
+        LSApplicationSupportsSecureRestorableState: true
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.galaxycontrol.app
+        PRODUCT_NAME: Galaxy Control
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+        GENERATE_INFOPLIST_FILE: NO
+        COMBINE_HIDPI_IMAGES: YES
+        LD_RUNPATH_SEARCH_PATHS:
+          - "$(inherited)"
+          - "@executable_path/../Frameworks"
+        INFOPLIST_KEY_NSHumanReadableCopyright: ""
+
+  GalaxyControlWidgets:
+    type: app-extension
+    platform: macOS
+    sources:
+      - path: GalaxyControlWidgets
+        excludes:
+          - "**/.DS_Store"
+    dependencies:
+      - package: GalaxyControlCore
+    info:
+      path: Config/GalaxyControlWidgets-Info.plist
+      properties:
+        CFBundleDisplayName: Galaxy Control Widgets
+        CFBundleName: Galaxy Control Widgets
+        CFBundleShortVersionString: "1.0"
+        CFBundleVersion: "1"
+        CFBundlePackageType: XPC!
+        LSMinimumSystemVersion: "14.0"
+        NSExtension:
+          NSExtensionPointIdentifier: com.apple.widgetkit-extension
+    entitlements:
+      path: Config/GalaxyControlWidgets.entitlements
+      properties:
+        com.apple.security.app-sandbox: true
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.galaxycontrol.app.widgets
+        PRODUCT_NAME: GalaxyControlWidgets
+        GENERATE_INFOPLIST_FILE: NO
+        SKIP_INSTALL: YES
+        APPLICATION_EXTENSION_API_ONLY: YES
+        LD_RUNPATH_SEARCH_PATHS:
+          - "$(inherited)"
+          - "@executable_path/../../../../Frameworks"
+
+schemes:
+  GalaxyControl:
+    build:
+      targets:
+        GalaxyControl: all
+        GalaxyControlWidgets: all
+    run:
+      config: Debug
+      commandLineArguments: {}
+    archive:
+      config: Release

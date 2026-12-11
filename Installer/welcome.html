@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<style>
+  :root { color-scheme: dark; }
+  body {
+    margin: 0;
+    font: 13px/1.55 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", sans-serif;
+    color: #eef3ff;
+    background: #070b14;
+  }
+  .wrap { padding: 26px 28px 18px; }
+  .eyebrow {
+    font-size: 11px; letter-spacing: .14em; text-transform: uppercase;
+    color: #6fc3ff; margin: 0 0 10px;
+  }
+  h1 { font-size: 24px; line-height: 1.15; margin: 0 0 8px; letter-spacing: -.02em; }
+  p { margin: 0 0 12px; color: #aab6cc; }
+  .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 18px; }
+  .card {
+    border: 1px solid rgba(255,255,255,.09);
+    background: rgba(255,255,255,.035);
+    border-radius: 10px; padding: 12px 14px;
+  }
+  .card strong { display: block; color: #eef3ff; font-size: 12px; margin-bottom: 2px; }
+  .card span { color: #8f9db5; font-size: 11px; }
+  ul { margin: 0; padding-left: 18px; color: #aab6cc; }
+  li { margin: 3px 0; }
+  a { color: #6fc3ff; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <p class="eyebrow">macOS installer</p>
+    <h1>Galaxy Control 1.0</h1>
+    <p>A local-only control center for Android devices. This installer places the app in
+      <strong>/Applications</strong> and includes the WidgetKit extension.</p>
+
+    <div class="grid">
+      <div class="card"><strong>USB + Wi-Fi ADB</strong><span>Pair with a code and reconnect automatically.</span></div>
+      <div class="card"><strong>Live telemetry</strong><span>Battery, CPU, memory, storage and uptime.</span></div>
+      <div class="card"><strong>Screen control</strong><span>Mirroring through scrcpy in its own window.</span></div>
+      <div class="card"><strong>Widgets</strong><span>Small, medium and large cached snapshots.</span></div>
+    </div>
+
+    <p style="margin-top:18px">Requires macOS 14 or later, plus <code>adb</code> and <code>scrcpy</code>
+      from Homebrew. The app does not bundle them.</p>
+    <p>No accounts. No telemetry. No cloud backend.</p>
+    <p style="font-size:11px;color:#7d8aa1">Copyright © 2026 Apiwish Anutaravanchickul.
+      Open source under the Apache License 2.0.</p>
+  </div>
+</body>
+</html>

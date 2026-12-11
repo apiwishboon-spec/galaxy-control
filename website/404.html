@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Page not found — Galaxy Control</title>
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="assets/favicon-32.png" sizes="32x32">
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    .notfound { min-height: 72vh; display: grid; place-items: center; text-align: center; padding: 80px 0; }
+    .notfound .code { font: 700 clamp(64px, 14vw, 120px)/1 var(--mono); letter-spacing: -.06em; color: transparent; background: linear-gradient(100deg, #8dc8ff, #38e0d0); -webkit-background-clip: text; background-clip: text; }
+    .notfound h1 { font-size: clamp(28px, 5vw, 42px); margin: 10px 0 12px; }
+    .notfound p { color: var(--muted); max-width: 460px; margin: 0 auto 26px; }
+    .notfound .cta-row { justify-content: center; }
+  </style>
+</head>
+<body>
+  <div class="aurora" aria-hidden="true">
+    <span class="blob blob-a"></span><span class="blob blob-b"></span>
+  </div>
+  <header class="nav">
+    <div class="shell nav-inner">
+      <a class="brand" href="/"><img src="assets/favicon-192.png" alt="" width="30" height="30"><span>Galaxy Control</span></a>
+      <nav class="nav-links"><a href="/">Home</a><a href="/#install">Install</a><a href="https://github.com/apiwishboon-spec/galaxy-control">GitHub</a></nav>
+    </div>
+  </header>
+  <main class="shell notfound">
+    <div>
+      <div class="code">404</div>
+      <h1>This page drifted out of orbit.</h1>
+      <p>The link is broken or the page moved. The download and documentation are still right where they should be.</p>
+      <div class="cta-row">
+        <a class="button button-primary" href="/">Back to home</a>
+        <a class="button button-ghost" href="https://github.com/apiwishboon-spec/galaxy-control" target="_blank" rel="noopener">View on GitHub</a>
+      </div>
+    </div>
+  </main>
+</body>
+</html>
