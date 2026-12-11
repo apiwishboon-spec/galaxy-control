@@ -68,9 +68,13 @@ final class AppModel {
     // Feature state
     var androidNotifications: [AndroidNotification] = []
     var pairingState: PairingState = .idle
+    var qrPairing = QRPairingSession()
     var quickActionStates: [QuickAction: QuickActionState] = [:]
     var clipboardReadResult: ClipboardReadResult?
     var lastScreenshotURL: URL?
+
+    // Internals shared across extensions
+    @ObservationIgnored var qrPairingTask: Task<Void, Never>?
 
     // Internals shared across extensions
     @ObservationIgnored var historyStore: HistoryStore?

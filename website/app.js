@@ -93,10 +93,16 @@
     }
     const assets = Array.isArray(release.assets) ? release.assets : [];
     const pkg = assets.find((a) => /\.pkg$/i.test(a.name));
+    const dmg = assets.find((a) => /\.dmg$/i.test(a.name));
     const zip = assets.find((a) => /\.zip$/i.test(a.name));
     if (pkg?.browser_download_url) {
       document.querySelectorAll("[data-pkg-link]").forEach((el) => {
         el.setAttribute("href", pkg.browser_download_url);
+      });
+    }
+    if (dmg?.browser_download_url) {
+      document.querySelectorAll("[data-dmg-link]").forEach((el) => {
+        el.setAttribute("href", dmg.browser_download_url);
       });
     }
     if (zip?.browser_download_url) {

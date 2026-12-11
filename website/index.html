@@ -269,7 +269,7 @@
       <div class="section-head reveal">
         <span class="kicker">Install</span>
         <h2>From download to connected in minutes.</h2>
-        <p>Choose the installer for the normal path. The zip is there if you prefer to manage the app yourself.</p>
+        <p>Pick the installer you like. The PKG includes a license agreement; the DMG is a simple drag-and-drop.</p>
       </div>
 
       <div class="download-grid">
@@ -278,7 +278,7 @@
             <span class="file-icon">pkg</span>
             <div>
               <h3>macOS installer</h3>
-              <p>Recommended · installs to Applications</p>
+              <p>Recommended · license agreement</p>
             </div>
           </div>
           <div class="download-meta">
@@ -289,15 +289,34 @@
           <a class="button button-primary full" href="https://github.com/apiwishboon-spec/galaxy-control/releases/latest/download/GalaxyControl-1.0.pkg" data-pkg-link>
             Download .pkg
           </a>
-          <p class="fine">Includes the Apache 2.0 license agreement and the widget extension.</p>
+          <p class="fine">Guided install into /Applications with the Apache 2.0 license agreement.</p>
         </article>
 
         <article class="download-card reveal" data-delay="80">
           <div class="download-head">
+            <span class="file-icon zip">dmg</span>
+            <div>
+              <h3>Drag-and-drop DMG</h3>
+              <p>Simple install</p>
+            </div>
+          </div>
+          <div class="download-meta">
+            <span>Version <b data-release-version>1.0</b></span>
+            <span>~2.8 MB</span>
+            <span>Drag to Applications</span>
+          </div>
+          <a class="button button-ghost full" href="https://github.com/apiwishboon-spec/galaxy-control/releases/latest/download/GalaxyControl-1.0.dmg" data-dmg-link>
+            Download .dmg
+          </a>
+          <p class="fine">Open the DMG and drag Galaxy Control into Applications.</p>
+        </article>
+
+        <article class="download-card reveal" data-delay="120">
+          <div class="download-head">
             <span class="file-icon zip">zip</span>
             <div>
-              <h3>Application archive</h3>
-              <p>For manual installation</p>
+              <h3>ZIP archive</h3>
+              <p>Manual / portable</p>
             </div>
           </div>
           <div class="download-meta">
@@ -308,7 +327,7 @@
           <a class="button button-ghost full" href="https://github.com/apiwishboon-spec/galaxy-control/releases/latest/download/GalaxyControl-1.0.zip" data-zip-link>
             Download .zip
           </a>
-          <p class="fine">Drag the app to Applications, then launch it once to register widgets.</p>
+          <p class="fine">Unzip, move to Applications, then launch once to register widgets.</p>
         </article>
       </div>
 
@@ -330,7 +349,7 @@
         <li class="reveal" data-delay="60">
           <span class="step-num">02</span>
           <h3>Prepare the phone</h3>
-          <p>Enable Developer options and USB debugging. For Wi-Fi, open Wireless debugging and use the pairing-code flow in the app.</p>
+          <p>Enable Developer options and USB debugging. For Wi-Fi, open Wireless debugging and pair with the QR code (or pairing code) in the app.</p>
         </li>
         <li class="reveal" data-delay="120">
           <span class="step-num">03</span>
@@ -355,12 +374,16 @@
           <p>No. scrcpy opens its own window. macOS does not allow another app's window to be reliably reparented into a SwiftUI view, so the honest path is one-click scrcpy with the right options. A native in-app stream is a separate, larger project.</p>
         </details>
         <details>
-          <summary>Why is there no QR pairing yet?</summary>
-          <p>The pairing-code flow is implemented and works with the standard ADB pairing service. QR pairing is not shipped until its payload handling can be verified properly on a real device. It is not faked.</p>
+          <summary>How does QR pairing work?</summary>
+          <p>Open <b>Pair Over Wi‑Fi</b> in the app, then on your phone go to <b>Wireless debugging → Pair device with QR code</b> and scan the code shown on your Mac. The app uses the Android ADB wireless-debugging QR format and listens for the pairing service automatically. If QR pairing doesn't work on your device, the pairing-code tab is still there as a fallback.</p>
         </details>
         <details>
           <summary>Where does widget data come from?</summary>
           <p>The app writes a compact JSON snapshot while it runs. Widgets read that cache and show a timestamp. They are not a real-time channel and will not update by themselves while the app is closed.</p>
+        </details>
+        <details>
+          <summary>Can you sign it so macOS doesn't warn me?</summary>
+          <p>Not without a paid Apple Developer ID ($99/year) for Developer ID signing + notarization. This is an Apple requirement for trusted public downloads, not something the app can bypass. The source is open, the checksums are published, and the warning can be cleared once via <b>System Settings → Privacy &amp; Security → Open Anyway</b>. If you get a Developer ID later, the build scripts already support signing and notarization.</p>
         </details>
         <details>
           <summary>What data leaves my Mac?</summary>

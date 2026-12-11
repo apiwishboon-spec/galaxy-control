@@ -206,7 +206,7 @@ This repository builds successfully, runs on macOS, and passes its core test sui
 exercised against a **Samsung SM-A366B (Galaxy A36 5G, Android 17)** over wireless ADB: connection,
 telemetry, widget registration/snapshot writing, and scrcpy server launch. USB debugging, clipboard
 reads, visible mirroring, notification dumps and `screenrecord` still need validation on more devices
-and Android versions. QR pairing is not implemented; pairing-code flow is. See
+and Android versions. QR pairing is implemented (Android wireless-debugging QR format) with pairing code as fallback. See
 [docs/LIMITATIONS.md](docs/LIMITATIONS.md) before treating any behavior as device-validated.
 
 ## License

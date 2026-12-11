@@ -23,11 +23,98 @@ extension AppModel {
         }
     }
 
+    // MARK: - QR pairing
+
+    func startQrPairing() {
+        guard adb != nil else {
+            pairingState = .failure("ADB is not available.")
+            return
+        }
+        qrPairingTask?.cancel()
+        qrPairing = QRPairingSession.make()
+        log(.info, "QR pairing started (service \(qrPairing.serviceName))")
+        qrPairingTask = Task { [weak self] in
+            await self?.monitorQrPairing()
+        }
+    }
+
+    func stopQrPairing(message: String? = nil) {
+        let wasActive = qrPairing.isActive
+        qrPairingTask?.cancel()
+        qrPairingTask = nil
+        guard wasActive || message != nil else { return }
+        if wasActive {
+            qrPairing.reset(message: message ?? "QR pairing stopped.")
+        } else if let message {
+            qrPairing.status = message
+        }
+    }
+
+    private func monitorQrPairing() async {
+        var attempted: Set<String> = []
+        var ticks = 0
+        while !Task.isCancelled {
+            guard let adb else { return }
+            ticks += 1
+            do {
+                let services = try await adb.mdnsServices()
+                mdnsServices = services
+                mdnsError = nil
+
+                let pairingServices = services.filter(\.isPairingService)
+                if let service = pairingServices.first(where: { !attempted.contains($0.endpoint) }) {
+                    attempted.insert(service.endpoint)
+                    qrPairing.status = "Phone found. Pairing with \(service.endpoint)…"
+                    do {
+                        _ = try await adb.pair(endpoint: service.endpoint, code: qrPairing.password)
+                        qrPairing.status = "Paired. Connecting…"
+                        addEvent(
+                            kind: .pairing,
+                            title: "QR pairing complete",
+                            message: "Paired with \(service.endpoint). The QR password was not stored."
+                        )
+                        log(.info, "QR pairing succeeded for \(service.endpoint)")
+                        try? await Task.sleep(nanoseconds: 800_000_000)
+                        await refreshMdns()
+                        if let connectService = bestConnectService(forEndpoint: service.endpoint) ?? mdnsServices.first(where: \.isConnectService) {
+                            await connect(endpoint: connectService.endpoint, remember: true)
+                        } else {
+                            await refreshDevices(userInitiated: true)
+                        }
+                        qrPairing.isActive = false
+                        qrPairing.status = "Paired and connected. You can close this sheet."
+                        pairingState = .success("Paired using QR code.")
+                        qrPairingTask = nil
+                        return
+                    } catch {
+                        qrPairing.status = "Found \(service.endpoint) but pairing failed: \(error.localizedDescription). Waiting for another try…"
+                        log(.warning, "QR pairing attempt failed for \(service.endpoint): \(error.localizedDescription)")
+                    }
+                } else if pairingServices.isEmpty {
+                    if ticks % 5 == 0 {
+                        qrPairing.status = "Waiting for your phone to scan this code… (make sure Wireless debugging is open)"
+                    }
+                }
+            } catch {
+                if !Task.isCancelled {
+                    mdnsError = error.localizedDescription
+                }
+            }
+
+            do {
+                try await Task.sleep(nanoseconds: 2_000_000_000)
+            } catch {
+                return
+            }
+        }
+    }
+
     func pair(endpoint: String, code: String) async {
         guard let adb else {
             pairingState = .failure("ADB is not available.")
             return
         }
+        stopQrPairing(message: "QR pairing stopped because manual pairing was used.")
         let trimmedEndpoint = endpoint.trimmingCharacters(in: .whitespacesAndNewlines)
         let trimmedCode = code.trimmingCharacters(in: .whitespacesAndNewlines)
         guard !trimmedEndpoint.isEmpty, !trimmedCode.isEmpty else {
