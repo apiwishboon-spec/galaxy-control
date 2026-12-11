@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://galaxy-control.pages.dev/sitemap.xml
+Sitemap: https://galaxy-control.apiwish-boon.workers.dev/sitemap.xml

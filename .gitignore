@@ -19,10 +19,10 @@ Packages/GalaxyControlCore/.build/
 *.xccheckout
 *.moved-aside
 
-# Cloudflare
+.dev.vars*
+!.dev.vars.example
+.env*
+!.env.example
 .wrangler/
 node_modules/
-
-# Local installers
 *.pkg
-.github/

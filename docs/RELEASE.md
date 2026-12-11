@@ -141,7 +141,7 @@ npx wrangler pages project create galaxy-control --production-branch main
 npx wrangler pages deploy website --project-name galaxy-control --branch main
 ```
 
-The project URL is `https://galaxy-control.pages.dev`. If you use a custom domain, update:
+The project URL is `https://galaxy-control.apiwish-boon.workers.dev`. If you use a custom domain, update:
 
 - `website/robots.txt` (sitemap URL)
 - `website/sitemap.xml` (`<loc>`)
