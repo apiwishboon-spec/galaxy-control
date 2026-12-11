@@ -11,6 +11,8 @@ Mac and talks directly to the phone through `adb` and `scrcpy`.
 
 ---
 
+**Download:** https://galaxy-control.apiwish-boon.workers.dev
+
 ## Highlights
 
 - **USB and wireless ADB** — detects connected devices, supports authenticated pairing with a
